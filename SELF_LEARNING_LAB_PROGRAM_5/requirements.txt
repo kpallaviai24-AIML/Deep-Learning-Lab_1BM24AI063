@@ -1,0 +1,8 @@
+numpy
+matplotlib
+pandas
+scikit-learn
+librosa
+soundfile
+requests
+tqdm
