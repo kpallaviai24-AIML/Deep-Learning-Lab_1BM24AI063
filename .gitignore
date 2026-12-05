@@ -31,3 +31,4 @@ __pycache__/
 *.pyc
 *.pth
 SELF_LEARNING_LAB_PROGRAM_2/04_CIFAR10_CNN/data/
+SELF_LEARNING_LAB_PROGRAM_4/data/
