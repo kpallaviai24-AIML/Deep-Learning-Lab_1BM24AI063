@@ -40,3 +40,13 @@ except Exception as error:
     print("Unable to fetch datasets:", error)
 
 print("\nHugging Face Hub introduction completed.")
+import os
+
+output_dir = os.path.join(os.path.dirname(__file__), "outputs")
+os.makedirs(output_dir, exist_ok=True)
+
+with open(os.path.join(output_dir, "huggingface_results.txt"), "w", encoding="utf-8") as file:
+    file.write("Hugging Face Hub Exploration\n")
+    file.write("Successfully explored popular models and datasets.\n")
+
+print("\nResults saved in outputs/huggingface_results.txt")
