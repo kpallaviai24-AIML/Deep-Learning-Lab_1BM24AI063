@@ -1,0 +1,12 @@
+# CIFAR-10 downloaded dataset
+SELF_LEARNING_LAB_PROGRAM_2/04_CIFAR10_CNN/data/
+
+# Trained model weights
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
