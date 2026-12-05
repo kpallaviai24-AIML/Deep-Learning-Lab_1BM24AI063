@@ -2,51 +2,52 @@
 # Deep Learning Lab
 
 ## Student Details
-- Name: K PALLAVI
-- USN: 1BM24AI063
-- Course: Deep Learning Lab (CONTINUOUS EVALUATION)
-- Department: Artificial Intelligence and Machine Learning
+- Name : K PALLAVI
+- USN : 1BM24AI063
+- Section : 5E
+- Course : Deep Learning Lab (CONTINUOUS EVALUATION)
+- Department : Artificial Intelligence and Machine Learning
 
-## Repository Overview
-This repository contains implementations of Deep Learning Lab programs, including gradient descent algorithms, optimizers, overfitting analysis, regularization, early stopping, and neural network architectures.
+# Deep Learning Lab – Self Learning Programs
 
-## Programs
+This repository contains the implementation and experimental work for **Self Learning Lab Programs 1–6**, covering neural networks, optimization techniques, recurrent architectures, and model evaluation.
 
-### Program 01: Gradient Descent and MLP
-- Batch Gradient Descent
-- Stochastic Gradient Descent
-- Mini-Batch Gradient Descent
-- Optimizers and Learning Rates
-- Overfitting Analysis
-- Regularization Techniques
-- Early Stopping
-- Plain MLP vs Residual MLP
+## Programs Overview
 
-### Program 02
-Add the official experiment title and description here.
-
-### Program 03
-Add the official experiment title and description here.
+| Program | Main Topics |
+|---|---|
+| Program 1 | Gradient Descent, MLP, Momentum, Adam, RMSProp, Regularization, Dropout, Early Stopping and Residual Networks |
+| Program 2 | Refer to the program folder for implementation details |
+| Program 3 | Refer to the program folder for implementation details |
+| Program 4 | Refer to the program folder for implementation details |
+| Program 5 | RNN, Backpropagation Through Time (BPTT), Gradient Checking and Spoken Digit Classification |
+| Program 6 | SimpleRNN, LSTM, GRU, Synthetic Memory Task, Vanishing and Exploding Gradients, Gradient Clipping and IMDb Sentiment Classification |
 
 ## Technologies Used
+
 - Python
-- NumPy
-- Pandas
+- NumPy and Pandas
 - Matplotlib
 - Scikit-learn
 - PyTorch
+- Jupyter Notebook
 
-## Installation
+## Repository Structure
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Deep_Learning_Lab_USN
-pip install -r Program_01_Gradient_Descent_and_MLP/requirements.txt
-```
+Deep-Learning-Lab/
+├── SELF_LEARNING_LAB_PROGRAM_1/
+├── SELF_LEARNING_LAB_PROGRAM_2/
+├── SELF_LEARNING_LAB_PROGRAM_3/
+├── SELF_LEARNING_LAB_PROGRAM_4/
+├── SELF_LEARNING_LAB_PROGRAM_5/
+├── SELF_LEARNING_LAB_PROGRAM_6/
+└── README.md
 
-## How to Run
 
-Navigate to the required program folder and execute its Python files.
+## Objective
 
-## Results
-Each experiment contains output graphs, CSV files, and other generated results in its respective outputs folder.
+To understand and implement deep learning concepts through practical experiments, compare neural network architectures, analyze model performance, and develop hands-on experience with PyTorch.
+
+---
+
+**Note:** Dataset files are excluded from GitHub where appropriate. Refer to individual program folders for implementation details and results.
